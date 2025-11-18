@@ -1,10 +1,13 @@
 from langchain_openai import ChatOpenAI
 from dotenv import load_dotenv
 from langchain_core.prompts import ChatPromptTemplate
+from langchain_mistralai import ChatMistralAI
 
 load_dotenv()
 
-llm = ChatOpenAI(model="gpt-4")
+# llm = ChatOpenAI(model="gpt-4")
+
+llm = ChatMistralAI(model="mistral-small-latest", temperature=0.7)
 
 # template = "Write a {tone} email to {company} expressing interest in the {position} position, mentioning {skill} as a key strength. Keep it to 4 lines max"
 
